@@ -37,7 +37,7 @@
 	<meta property="twitter:description"
 		content="Trigger HTTP webhooks from inbound email or cron schedules. Configure an endpoint once, then receive structured JSON payloads.">
 	<meta property="twitter:image" content="https://www.echovalue.dev/images/echovalue-og.png">
-	<link rel="stylesheet" href="../assets/css/dev-theme.css?v=14" />
+	<link rel="stylesheet" href="../assets/css/dev-theme.css?v=15" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
 		integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
 	<!-- Structured Data -->
@@ -159,11 +159,7 @@
 				Email or cron → webhook. Configure an endpoint once.<br />
 				Receive structured <span class="text-mono">HTTP POST</span> events from echoValue.
 			</p>
-			<div class="code-block">
-				<code><span class="code-comment"># Trigger types: email, cron</span><br />
-<span class="code-comment"># Native formats: Slack, Discord, Teams, Telegram, PagerDuty</span></code>
-			</div>
-			<div class="hero-actions mt-3">
+			<div class="hero-actions">
 				<a href="https://docs.echovalue.dev/webhook/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">api reference →</a>
 				<a href="https://dash.echovalue.dev" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">open dashboard ↗</a>
 			</div>
@@ -176,21 +172,36 @@
 			<div class="section-header">
 				<h2>how-it-works</h2>
 				<p>Three steps and no server. One endpoint for every trigger source.</p>
+				<p>Native formats are available for Slack, Discord, Teams, Telegram, and PagerDuty.</p>
 			</div>
 
 			<div class="code-block">
-				<span class="code-comment"># 1. Configure your webhook endpoint (once)</span><br />
-				curl 'https://api.echovalue.dev/webhook' \<br />
-				&nbsp;&nbsp;-H 'x-token: mytoken' \<br />
-				&nbsp;&nbsp;-H 'content-type: application/json' \<br />
-				&nbsp;&nbsp;-d '{"url":"https://myapp.example.com/hooks/events","trigger":"email"}'<br />
-				<span class="code-output">%
-					{"mailboxId":"r_abcd1234","email":"r_abcd1234@hook.echovalue.dev",...}</span><br /><br />
-				<span class="code-comment"># Or configure a scheduled webhook</span><br />
-				curl 'https://api.echovalue.dev/webhook' \<br />
-				&nbsp;&nbsp;-H 'x-token: mytoken' \<br />
-				&nbsp;&nbsp;-H 'content-type: application/json' \<br />
-				&nbsp;&nbsp;-d '{"url":"https://myapp.example.com/hooks/events","schedule":{"cron":"*/15 * * * *","timezone":"Europe/Rome"}}'<br />
+				<pre><code><span class="code-comment"># Configure your webhook endpoint</span>
+curl \
+  https://api.echovalue.dev/webhook \
+  -H 'x-token: mytoken' \
+  -H 'content-type:application/json' \
+  -d '{
+    "url": "https://example.com/hook",
+    "trigger": "email"
+  }'
+<span class="code-output">% {"mailboxId":"r_abcd1234",
+  "email":
+    "r_abcd1234@hook.echovalue.dev",
+  ...}</span>
+
+<span class="code-comment"># Or configure a scheduled webhook</span>
+curl \
+  https://api.echovalue.dev/webhook \
+  -H 'x-token: mytoken' \
+  -H 'content-type:application/json' \
+  -d '{
+    "url": "https://example.com/hook",
+    "schedule": {
+      "cron": "*/15 * * * *",
+      "timezone": "Europe/Rome"
+    }
+  }'</code></pre>
 			</div>
 
 			<div class="projects-grid">
