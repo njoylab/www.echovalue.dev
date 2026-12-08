@@ -119,6 +119,8 @@ Styles live only in `assets/css/dev-theme.css`. Use the tokens already defined o
 
 Product `h1`: put the product token in `<span class="mono">db</span>-api …`. The `.mono` span uses `--color-accent-green`: `#30d158` in dark mode and `#146c2e` in light mode for readable contrast. The navbar brand on these pages stays the default text color.
 
+On an API landing, use the existing compact hero to explain what the API does in the first viewport and give one action visual priority with `.btn-primary`. When it helps explain the API, use a short `curl` example in `.code-block` or a compact demo built with the existing styles. Put it just after the hero if it would otherwise push the primary action below the fold on mobile.
+
 Button labels are short commands, with an arrow when the link leaves the section: `read docs →`, `open dashboard ↗`, `view db-api →`. The navbar Dashboard item is `<a class="navbar-cta">`, not a `.btn`.
 
 A feature card:
@@ -149,6 +151,8 @@ Pricing always states no subscription and that credits do not expire. One tier i
 ## Free tools
 
 Free tools are separate apps at `https://{name}.echovalue.dev`: `geoip`, `lookup`, `jsonlint`, `markdown-viewer`, `webhook`, `secrets`, `crontab`, `urlsummary`, `jwt`, `qr`, `export`. Local folders sometimes differ (`json.echovalue.dev`, `md.echovalue.dev`, `social.echovalue.dev`). They are not pages in this checkout. The reference shell is [geoip](https://geoip.echovalue.dev) (`/Users/emiliano/dev/geoip.echovalue.dev`).
+
+Within the shared tool shell, start the main content with a short title and the inputs and controls needed to use the tool. For tools that show a result immediately, make that result visible on entry. Place longer explanations after the working area so the tool is ready to use on mobile.
 
 The navbar brand is `echoValue` and the tool name, in JetBrains Mono, written as two words: `echoValue geoip`. `echoValue` stays the default text color at weight 600. The tool name is the green accent: `var(--positive)`, which aliases `var(--ev-color-success)` (`#30d158`), at weight 500. This describes the separate free-tool apps. Marketing pages in this checkout use the theme-specific green token documented above. The name is the short lowercase id, the same string as the homepage card `h3`.
 
@@ -245,3 +249,4 @@ A product page is more than its HTML. When you add, rename, or remove one, updat
 - Internal links resolve from that file's depth; external links have `target` and `rel`
 - Both themes still readable: default dark, and light after toggling `.theme-toggle`
 - At 1024px the nav collapses; at 768px `.projects-grid` / `.pricing-grid` stack to one column. Check both sides of each breakpoint.
+- After layout changes, preview the page in a browser at desktop width and at 390 px wide. Inspect the first viewport and scroll through the sections below it. Check that the primary action or tool controls are easy to find and that code samples and other content fit without clipping or page-wide horizontal overflow.
