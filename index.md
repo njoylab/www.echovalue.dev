@@ -29,6 +29,7 @@ echoValue publishes pay-as-you-go APIs and free developer tools. The platform is
 
 ## Free Tools
 
+- [QR Code Generator](https://qr.echovalue.dev/) for free static QR codes and paid dynamic QR codes with editable destinations
 - URL Summary
 - GeoIP
 - JSON Lint and Formatter
