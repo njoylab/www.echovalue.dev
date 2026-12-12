@@ -13,6 +13,7 @@ echoValue offers [free developer tools](https://www.echovalue.dev/#tools) and [p
 - [GeoIP](https://geoip.echovalue.dev/) for IP geolocation
 - [Webhook Tester](https://webhook.echovalue.dev/) to inspect incoming HTTP requests
 - [Secrets](https://secrets.echovalue.dev/) to share encrypted text through one-time links
+- [JWT](https://jwt.echovalue.dev/) to decode, verify and sign JSON Web Tokens in the browser
 - [Crontab](https://crontab.echovalue.dev/) to build and read cron expressions
 - [URL Summary](https://urlsummary.echovalue.dev/) to extract metadata and summarize web pages
 
