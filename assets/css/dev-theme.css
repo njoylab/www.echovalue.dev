@@ -44,6 +44,7 @@
   --color-accent-orange: var(--ev-color-warning);
   --color-accent-purple: #bf5af2;
   --color-accent-cyan: #006d8f;
+  --color-link: var(--ev-color-accent-hover);
 
   /* Status */
   --color-success: var(--ev-color-success);
@@ -354,6 +355,7 @@ body {
 
 .hero h1 {
   font-size: clamp(2.75rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
   font-weight: 700;
   margin-bottom: 1.5rem;
   line-height: 1.1;
@@ -381,9 +383,27 @@ body {
   letter-spacing: 0;
 }
 
-.hero .hero-tagline {
-  font-size: 1.125rem;
+.hero:not(.compact) h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  text-wrap: balance;
+}
+
+.hero:not(.compact) p {
+  text-wrap: balance;
   margin-bottom: 2rem;
+}
+
+.hero:not(.compact) .btn {
+  justify-content: center;
+}
+
+.hero:not(.compact) .btn-secondary {
+  color: var(--color-text-primary);
+}
+
+#tools {
+  padding-top: var(--spacing-lg);
+  scroll-margin-top: 2rem;
 }
 
 .hero .code-block {
@@ -627,6 +647,7 @@ body {
 }
 
 .project-card p {
+  overflow-wrap: anywhere;
   font-size: 0.9375rem;
   color: var(--color-text-secondary);
   margin-bottom: 1.5rem;
@@ -657,18 +678,17 @@ body {
   opacity: 0.8;
 }
 
-/* Card copy links only. .btn anchors keep their own text color. */
-.project-card-content a:not(.btn) {
-  color: var(--color-accent-cyan);
-  text-decoration: none;
+main p a:not(.btn) {
+  color: var(--color-link);
+  text-underline-offset: 0.18em;
 }
 
-.project-card-content a:not(.btn):hover {
-  text-decoration: underline;
+main p a:not(.btn):hover {
+  color: var(--color-text-primary);
 }
 
-[data-theme="light"] .project-card-content a:not(.btn) {
-  color: var(--color-accent-blue);
+#tools .project-card-actions .btn {
+  padding-inline: 0.875rem;
 }
 
 .project-card-actions {
@@ -734,7 +754,7 @@ body {
 }
 
 .code-output {
-  color: var(--color-accent-cyan);
+  color: var(--color-link);
 }
 
 /* ===== PRICING CARDS ===== */
@@ -1037,6 +1057,7 @@ body {
   --color-accent-orange: #ff9f0a;
   --color-accent-purple: #bf5af2;
   --color-accent-cyan: #007a99;
+  --color-link: var(--color-accent-blue);
 
   --color-success: var(--ev-color-success);
   --color-warning: #ff9f0a;

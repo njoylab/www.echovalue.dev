@@ -55,6 +55,57 @@
           "title": "Webhook API documentation"
         }
       ]
+    },
+    {
+      "anchor": "https://api.echovalue.dev/myip",
+      "service-desc": [
+        {
+          "href": "https://docs.echovalue.dev/openapi.yaml",
+          "type": "application/yaml",
+          "title": "My IP OpenAPI specification"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://docs.echovalue.dev/myip/",
+          "type": "text/html",
+          "title": "My IP documentation"
+        }
+      ]
+    },
+    {
+      "anchor": "https://api.echovalue.dev/url-to-metadata",
+      "service-desc": [
+        {
+          "href": "https://docs.echovalue.dev/openapi.yaml",
+          "type": "application/yaml",
+          "title": "URL to Metadata OpenAPI specification"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://docs.echovalue.dev/url-to-metadata/",
+          "type": "text/html",
+          "title": "URL to Metadata documentation"
+        }
+      ]
+    },
+    {
+      "anchor": "https://api.echovalue.dev/dns-lookup",
+      "service-desc": [
+        {
+          "href": "https://docs.echovalue.dev/openapi.yaml",
+          "type": "application/yaml",
+          "title": "DNS Lookup OpenAPI specification"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://docs.echovalue.dev/dns-lookup/",
+          "type": "text/html",
+          "title": "DNS Lookup documentation"
+        }
+      ]
     }
   ]
 }

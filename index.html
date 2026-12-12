@@ -7,7 +7,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title>echoValue - Simple APIs & Free Developer Tools</title>
 	<meta name="description"
-		content="echoValue provides simple, pay-as-you-go APIs for developers. Key-Value Store, Webhook API, API utilities like My IP, URL To Metadata, and DNS Lookup, plus free tools like JSONLint, GeoIP, URL Summary, Lookup, and Crontab. No subscriptions, no complexity.">
+		content="Validate JSON, generate QR codes and test webhooks for free. Use pay-as-you-go APIs for key-value storage, scheduled webhooks, DNS and URL metadata.">
 	<meta name="author" content="Emiliano Saurin">
 	<link rel="canonical" href="https://www.echovalue.dev/">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
 	<meta property="og:url" content="https://www.echovalue.dev/">
 	<meta property="og:title" content="echoValue - Simple APIs & Free Developer Tools">
 	<meta property="og:description"
-		content="echoValue provides simple, pay-as-you-go APIs for developers. Key-Value Store, Webhook API, My IP, URL To Metadata, and free developer tools including Crontab.">
+		content="Validate JSON, generate QR codes and test webhooks for free. Use pay-as-you-go APIs for key-value storage, scheduled webhooks, DNS and URL metadata.">
 	<meta property="og:image" content="https://www.echovalue.dev/images/echovalue-og.png">
 	<meta property="og:image:width" content="1200">
 	<meta property="og:image:height" content="630">
@@ -42,9 +42,9 @@
 	<meta property="twitter:url" content="https://www.echovalue.dev/">
 	<meta property="twitter:title" content="echoValue - Simple APIs & Free Developer Tools">
 	<meta property="twitter:description"
-		content="echoValue provides simple, pay-as-you-go APIs for developers. Key-Value Store, Webhook API, My IP, URL To Metadata, and free developer tools including Crontab.">
+		content="Validate JSON, generate QR codes and test webhooks for free. Use pay-as-you-go APIs for key-value storage, scheduled webhooks, DNS and URL metadata.">
 	<meta property="twitter:image" content="https://www.echovalue.dev/images/echovalue-og.png">
-	<link rel="stylesheet" href="assets/css/dev-theme.css?v=15" />
+	<link rel="stylesheet" href="assets/css/dev-theme.css?v=16" />
 	<link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
 		integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
@@ -105,6 +105,8 @@
 					"My IP API",
 					"URL To Metadata API",
 					"QR Code Generator",
+					"Markdown Viewer",
+					"One-time Secret Sharing",
 					"IP Geolocation Tool",
 					"JSON Linter and Formatter",
 					"DNS Lookup and Security Analyzer",
@@ -138,10 +140,10 @@
 				<span></span>
 			</button>
 			<ul class="navbar-nav" id="navbar-nav">
-				<li><a href="#projects">Projects</a></li>
+				<li><a href="#tools">Free Tools</a></li>
+				<li><a href="#projects">APIs</a></li>
 				<li><a href="#api-utilities">API Utilities</a></li>
 				<li><a href="#pricing">Pricing</a></li>
-				<li><a href="#tools">Free Tools</a></li>
 				<li><a href="#opensource">Open Source</a></li>
 				<li><a href="#contact">Contact</a></li>
 				<li><a href="https://docs.echovalue.dev" target="_blank" rel="noopener noreferrer">Documentation</a></li>
@@ -155,27 +157,199 @@
 	<!-- Hero Section -->
 	<section class="hero">
 		<div class="container">
-			<h1>Free Developer Tools & Pay-As-You-Go APIs</h1>
+			<h1>Developer tools &amp; <span class="mono">APIs</span></h1>
 			<p>
-				Pay-as-you-go APIs and free developer tools.<br />
-				No subscriptions, no lock-in. Just <span class="text-mono">code</span> that works.
-			</p>
-			<p class="text-muted hero-tagline">
-				$ curl · serverless-ready · built for side projects
+				Validate JSON, create QR codes or test webhooks for free.
+				Use pay-as-you-go APIs to store data and schedule HTTP requests.
 			</p>
 			<div class="hero-actions">
-				<a href="#projects" class="btn btn-primary">explore --all</a>
-				<a href="https://dash.echovalue.dev" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">open dashboard ↗</a>
+				<a href="#tools" class="btn btn-primary">free developer tools ↓</a>
+				<a href="#projects" class="btn btn-secondary">explore APIs ↓</a>
 			</div>
 		</div>
 	</section>
 
-	<!-- Projects Section -->
-	<section id="projects" class="section no-border">
+	<!-- Free Tools Section -->
+	<section id="tools" class="section no-border">
 		<div class="container">
 			<div class="section-header">
-				<h2>projects</h2>
-				<p>All projects share one token and one credit balance. Top up once, use it anywhere.</p>
+				<h2>free-tools</h2>
+				<p>Open any tool in your browser. No API token required.</p>
+			</div>
+
+			<div class="projects-grid">
+				<!-- QR Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-qrcode" aria-hidden="true"></i></span>
+						<h3>qr</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Create static QR codes for free and download PNG or SVG files. Paid dynamic codes let you edit the destination after printing.</p>
+						<div class="project-card-actions">
+							<a href="https://qr.echovalue.dev/" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open QR generator ↗</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- JSONLint Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon text-mono">{ }</span>
+						<h3>jsonlint</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Validate and format JSON in your browser without uploading it. Use the jq playground to filter and transform data.</p>
+						<div class="project-card-actions">
+							<a href="https://jsonlint.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open JSONLint ↗</a>
+							<a href="https://jsonlint.echovalue.dev/jq-playground/" class="btn btn-secondary"
+								target="_blank" rel="noopener noreferrer">jq playground</a>
+							<a href="https://github.com/njoylab/json-linter-tool" class="btn btn-secondary"
+								target="_blank" rel="noopener noreferrer">
+								<i class="fab fa-github"></i> github
+							</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Markdown Viewer Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-brands fa-markdown"></i></span>
+						<h3>markdown-viewer</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Preview Markdown files with syntax highlighting, tables and YAML frontmatter. Share a link directly from your browser.</p>
+						<div class="project-card-actions">
+							<a href="https://markdown-viewer.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open viewer ↗</a>
+							<a href="https://github.com/njoylab/markdown-viewer" class="btn btn-secondary"
+								target="_blank" rel="noopener noreferrer">
+								<i class="fab fa-github"></i> github
+							</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Lookup Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+						<h3>lookup</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Look up a domain or IP address and get the results as JSON.</p>
+						<div class="project-card-actions">
+							<a href="https://lookup.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open lookup ↗</a>
+							<a href="https://docs.echovalue.dev/dns-lookup/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">DNS API ↗</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- GeoIP Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-globe"></i></span>
+						<h3>geoip</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Find the city, country, time zone and internet provider for an IP address.</p>
+						<div class="project-card-actions">
+							<a href="https://geoip.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open GeoIP ↗</a>
+							<a href="https://geoip.echovalue.dev/ipv6" class="btn btn-secondary" target="_blank"
+								rel="noopener noreferrer">IPv6 checker</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Webhook Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-right-left"></i></span>
+						<h3>webhook</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Send requests to a temporary URL and inspect incoming payloads live. Requests stay in memory for 24 hours.</p>
+						<div class="project-card-actions">
+							<a href="https://webhook.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">test a webhook ↗</a>
+							<a href="webhook-api/" class="btn btn-secondary">webhook API →</a>
+							<a href="https://github.com/njoylab/webhook.echovalue.dev" class="btn btn-secondary"
+								target="_blank" rel="noopener noreferrer">
+								<i class="fab fa-github"></i> github
+							</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Secrets Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-key"></i></span>
+						<h3>secrets</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Share encrypted text through a one-time link. Set a password, choose an expiry or revoke the link.</p>
+						<div class="project-card-actions">
+							<a href="https://secrets.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">share a secret ↗</a>
+							<a href="https://github.com/njoylab/secrets" class="btn btn-secondary"
+								target="_blank" rel="noopener noreferrer">
+								<i class="fab fa-github"></i> github
+							</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- Crontab Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-clock"></i></span>
+						<h3>crontab</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Build a cron expression or paste one to see when your job will run.</p>
+						<div class="project-card-actions">
+							<a href="https://crontab.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open crontab ↗</a>
+							<a href="webhook-api/#triggers" class="btn btn-secondary">cron triggers →</a>
+							<a href="https://github.com/njoylab/crontab.echovalue.dev" class="btn btn-secondary"
+								target="_blank" rel="noopener noreferrer">
+								<i class="fab fa-github"></i> github
+							</a>
+						</div>
+					</div>
+				</article>
+
+				<!-- URL Summary Tool Card -->
+				<article class="project-card">
+					<div class="project-card-header">
+						<span class="project-card-icon"><i class="fa-solid fa-file-lines"></i></span>
+						<h3>urlsummary</h3>
+					</div>
+					<div class="project-card-content">
+						<p>Extract metadata from a web page as JSON or generate an AI summary.</p>
+						<div class="project-card-actions">
+							<a href="https://urlsummary.echovalue.dev" class="btn btn-primary" target="_blank"
+								rel="noopener noreferrer">open URL summary ↗</a>
+							<a href="https://docs.echovalue.dev/url-to-metadata/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">metadata API ↗</a>
+						</div>
+					</div>
+				</article>
+			</div>
+		</div>
+	</section>
+
+	<!-- APIs Section -->
+	<section id="projects" class="section">
+		<div class="container">
+			<div class="section-header">
+				<h2>apis</h2>
+				<p>Start with 100 free credits. One token and one balance cover every API.</p>
 			</div>
 
 			<div class="projects-grid">
@@ -198,7 +372,7 @@
 						</ul>
 						<div class="project-card-actions">
 							<a href="db-api/" class="btn btn-primary">view db-api →</a>
-							<a href="https://docs.echovalue.dev/key-value/" class=" btn btn-secondary" target="_blank" rel="noopener noreferrer">api-ref</a>
+							<a href="https://docs.echovalue.dev/key-value/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">api-ref</a>
 						</div>
 					</div>
 				</article>
@@ -367,7 +541,7 @@ curl 'https://api.echovalue.dev/dns-lookup' \<br />
 						<li>✓ Shared across APIs</li>
 					</ul>
 					<a href="https://docs.echovalue.dev/token/recharge/" class="btn btn-primary btn-block" target="_blank"
-						rel="noopener noreferrer">buy credits</a>
+						rel="noopener noreferrer">recharge guide ↗</a>
 				</div>
 
 				<div class="pricing-card">
@@ -380,7 +554,7 @@ curl 'https://api.echovalue.dev/dns-lookup' \<br />
 						<li>✓ Best value</li>
 					</ul>
 					<a href="https://docs.echovalue.dev/token/recharge/" class="btn btn-primary btn-block" target="_blank"
-						rel="noopener noreferrer">buy credits</a>
+						rel="noopener noreferrer">recharge guide ↗</a>
 				</div>
 			</div>
 
@@ -432,258 +606,6 @@ curl 'https://api.echovalue.dev/dns-lookup' \<br />
 					<a href="https://dash.echovalue.dev" class="btn btn-primary" target="_blank" rel="noopener noreferrer">open dashboard ↗</a>
 					<a href="https://docs.echovalue.dev" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">read docs</a>
 				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- Free Tools Section -->
-	<section id="tools" class="section">
-		<div class="container">
-			<div class="section-header">
-				<h2>free-tools</h2>
-				<p>Free utilities with no ads or tracking. Most run in your browser.</p>
-			</div>
-
-			<div class="projects-grid">
-
-				<!-- QR Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-qrcode" aria-hidden="true"></i></span>
-						<h3>qr</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							Create free static QR codes for links, Wi-Fi, and more. With a paid dynamic QR code,
-							you can change the destination even after printing.
-						</p>
-						<ul class="project-features">
-							<li>Free static QR codes, no signup</li>
-							<li>PNG and SVG downloads</li>
-							<li>Dynamic QR codes with a one-time payment</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://qr.echovalue.dev/" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open QR generator ↗</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- JSONLint Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon text-mono">{ }</span>
-						<h3>jsonlint</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							JSON validator and formatter. Runs entirely in your browser —
-							nothing is uploaded anywhere.
-						</p>
-						<ul class="project-features">
-							<li>Runs entirely in browser</li>
-							<li>No tracking</li>
-							<li>Syntax validation</li>
-							<li>Auto-formatting</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://jsonlint.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool
-								↗</a>
-							<a href="https://jsonlint.echovalue.dev/jq-playground/" class="btn btn-secondary"
-								target="_blank" rel="noopener noreferrer">jq playground</a>
-							<a href="https://github.com/njoylab/json-linter-tool" class="btn btn-secondary"
-								target="_blank" rel="noopener noreferrer">
-								<i class="fab fa-github"></i> github
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- Markdown Viewer Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-brands fa-markdown"></i></span>
-						<h3>markdown-viewer</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							Upload or drag-and-drop a Markdown file and preview the formatted
-							result. Frontmatter, GitHub tables, task lists and syntax
-							highlighting included.
-						</p>
-						<ul class="project-features">
-							<li>Runs entirely in browser</li>
-							<li>YAML frontmatter card</li>
-							<li>Outline navigation</li>
-							<li>Shareable links (client-side)</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://markdown-viewer.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool
-								↗</a>
-							<a href="https://github.com/njoylab/markdown-viewer" class="btn btn-secondary"
-								target="_blank" rel="noopener noreferrer">
-								<i class="fab fa-github"></i> github
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- Lookup Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
-						<h3>lookup</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							Free lookup utility for domains and IPs. Quick answers, no clutter.
-						</p>
-						<ul class="project-features">
-							<li>Free web tool</li>
-							<li>Domain and IP lookups</li>
-							<li>JSON output</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://lookup.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool
-								↗</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- GeoIP Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-globe"></i></span>
-						<h3>geoip</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							IP geolocation lookup: location, ISP, and timezone for any
-							address.
-						</p>
-						<ul class="project-features">
-							<li>Real-time lookups</li>
-							<li>Country + city data</li>
-							<li>Timezone info</li>
-							<li>ISP detection</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://geoip.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool
-								↗</a>
-							<a href="https://geoip.echovalue.dev/ipv6" class="btn btn-secondary" target="_blank"
-								rel="noopener noreferrer">IPv6 checker</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- Webhook Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-right-left"></i></span>
-						<h3>webhook</h3>
-					</div>
-					<div class="project-card-content">
-						<p>Webhook testing: grab a unique URL, send requests, inspect payloads live.</p>
-						<ul class="project-features">
-							<li>Open source</li>
-							<li>Free, no signup</li>
-							<li>24h in-memory retention</li>
-							<li>Request inspection</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://webhook.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool ↗</a>
-							<a href="https://github.com/njoylab/webhook.echovalue.dev" class="btn btn-secondary"
-								target="_blank" rel="noopener noreferrer">
-								<i class="fab fa-github"></i> github
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- Secrets Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-key"></i></span>
-						<h3>secrets</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							Share text through one-time links. The browser encrypts content
-							with AES-256-GCM before sending; the key never reaches the server.
-						</p>
-						<ul class="project-features">
-							<li>Client-side encryption</li>
-							<li>Optional password</li>
-							<li>Expiring links (1h–30d)</li>
-							<li>Control / cancel link</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://secrets.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool
-								↗</a>
-							<a href="https://github.com/njoylab/secrets" class="btn btn-secondary"
-								target="_blank" rel="noopener noreferrer">
-								<i class="fab fa-github"></i> github
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- Crontab Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-clock"></i></span>
-						<h3>crontab</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							Crontab utility for building, reading, and checking cron expressions.
-						</p>
-						<ul class="project-features">
-							<li>Open source</li>
-							<li>Free, no signup</li>
-							<li>Cron expression helper</li>
-							<li>Readable schedule output</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://crontab.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool ↗</a>
-							<a href="https://github.com/njoylab/crontab.echovalue.dev" class="btn btn-secondary"
-								target="_blank" rel="noopener noreferrer">
-								<i class="fab fa-github"></i> github
-							</a>
-						</div>
-					</div>
-				</article>
-
-				<!-- URL Summary Tool Card -->
-				<article class="project-card">
-					<div class="project-card-header">
-						<span class="project-card-icon"><i class="fa-solid fa-file-lines"></i></span>
-						<h3>urlsummary</h3>
-					</div>
-					<div class="project-card-content">
-						<p>
-							Pulls structured data out of any web page.
-						</p>
-						<ul class="project-features">
-							<li>JSON output</li>
-							<li>AI-powered summaries</li>
-							<li>API with 3rd party services</li>
-						</ul>
-						<div class="project-card-actions">
-							<a href="https://urlsummary.echovalue.dev" class="btn btn-primary" target="_blank"
-								rel="noopener noreferrer">open tool
-								↗</a>
-						</div>
-					</div>
-				</article>
-
 			</div>
 		</div>
 	</section>

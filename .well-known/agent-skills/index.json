@@ -27,7 +27,7 @@
       "type": "documentation",
       "description": "Documents the API catalog published for automated API discovery.",
       "url": "https://www.echovalue.dev/.well-known/agent-skills/api-catalog.md",
-      "sha256": "bf8204a4774813f277b65e1b3a326cd227940df632963dd329fae2610e0f0e67"
+      "sha256": "dd6d0e66e90911bfc3885c8cf0bf5fa046e9f16f37b61cfe3954397204ce2324"
     },
     {
       "name": "Agent Skills Index",
