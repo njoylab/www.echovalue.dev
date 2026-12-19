@@ -1,0 +1,220 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cron to HTTP Request | echoValue Webhook API</title>
+	<meta name="description"
+		content="Trigger a heartbeat endpoint from cron. Inspect the JSON body and compare the planned time with the time echoValue executed the request.">
+	<meta name="author" content="Emiliano Saurin">
+	<link rel="canonical" href="https://www.echovalue.dev/cron-to-http-request/">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+	<link rel="icon" href="/favicon.ico">
+	<link rel="manifest" href="/site.webmanifest">
+	<!-- Open Graph / Facebook -->
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://www.echovalue.dev/cron-to-http-request/">
+	<meta property="og:title" content="Cron to HTTP Request | echoValue Webhook API">
+	<meta property="og:description"
+		content="Trigger a heartbeat endpoint from cron. Inspect the JSON body and compare the planned time with the time echoValue executed the request.">
+	<meta property="og:image" content="https://www.echovalue.dev/images/echovalue-og.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<!-- Twitter -->
+	<meta property="twitter:card" content="summary_large_image">
+	<meta property="twitter:url" content="https://www.echovalue.dev/cron-to-http-request/">
+	<meta property="twitter:title" content="Cron to HTTP Request | echoValue Webhook API">
+	<meta property="twitter:description"
+		content="Trigger a heartbeat endpoint from cron. Inspect the JSON body and compare the planned time with the time echoValue executed the request.">
+	<meta property="twitter:image" content="https://www.echovalue.dev/images/echovalue-og.png">
+	<link rel="stylesheet" href="../assets/css/dev-theme.css?v=16" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		"name": "Cron to HTTP Request",
+		"url": "https://www.echovalue.dev/cron-to-http-request/",
+		"description": "Trigger a heartbeat endpoint from cron. Inspect the JSON body and compare the planned time with the time echoValue executed the request.",
+		"isPartOf": {
+			"@type": "WebSite",
+			"url": "https://www.echovalue.dev/"
+		},
+		"about": {
+			"@type": "WebAPI",
+			"name": "echoValue Webhook API",
+			"url": "https://www.echovalue.dev/webhook-api/"
+		}
+	}
+	</script>
+</head>
+
+<body>
+
+	<a href="#main" class="skip-link">Skip to content</a>
+
+	<!-- Navigation -->
+	<nav class="navbar">
+		<div class="container">
+			<a href="/" class="navbar-brand">
+				echoValue Webhook API
+			</a>
+			<button class="theme-toggle" aria-label="Toggle theme">
+				<i class="fa-solid fa-moon"></i>
+				<i class="fa-solid fa-sun"></i>
+			</button>
+			<button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navbar-nav">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+			<ul class="navbar-nav" id="navbar-nav">
+				<li><a href="#setup">Setup</a></li>
+				<li><a href="#preview">Preview</a></li>
+				<li><a href="../webhook-api/">Webhook API</a></li>
+				<li><a href="../webhook-api/#pricing">Pricing</a></li>
+				<li><a href="https://dash.echovalue.dev" class="navbar-cta" target="_blank" rel="noopener noreferrer">Dashboard</a></li>
+			</ul>
+		</div>
+	</nav>
+
+	<main id="main">
+
+	<section class="hero compact">
+		<div class="container">
+			<h1><span class="mono">Cron to HTTP Request</span></h1>
+			<p>Trigger a heartbeat endpoint from cron. Inspect the JSON body and compare the planned time with the time echoValue executed the request.</p>
+			<div class="hero-actions">
+				<a href="#setup" class="btn btn-primary">see example →</a>
+				<a href="https://crontab.echovalue.dev/#cron=*%2F15+*+*+*+*&amp;tz=UTC" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">preview runs ↗</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="setup" class="section no-border">
+		<div class="container container-narrow">
+			<div class="section-header">
+				<h2>setup</h2>
+				<p>Run an HTTP POST every 15 minutes</p>
+			</div>
+			<p class="section-intro">Use a test endpoint you control. To reuse a schedule from Crontab, replace the schedule field with the one from Copy schedule JSON. Runs must start within 30 days and stay at most 30 days apart.</p>
+			<p class="mt-2">Set <code>ECHOVALUE_TOKEN</code> in your shell. Keep tokens and private webhook URLs out of shared code.</p>
+			<div class="code-block code-block--copy">
+				<button class="copy-btn" type="button" data-copy-block aria-label="Copy cURL command">
+					<i class="fa-regular fa-copy"></i> <span data-copy-label>copy</span>
+				</button>
+				<pre><code>curl 'https://api.echovalue.dev/webhook' \
+  -H "x-token: $ECHOVALUE_TOKEN" \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "webhookId": "heartbeat",
+  "url": "https://example.com/hooks/heartbeat",
+  "schedule": {
+    "cron": "*/15 * * * *",
+    "timezone": "UTC"
+  }
+}'</code></pre>
+			</div>
+			<p>Start with 100 free credits. No subscription. Credits never expire.</p>
+			<div class="hero-actions">
+				<a href="https://dash.echovalue.dev" class="btn btn-primary" target="_blank" rel="noopener noreferrer">get a token ↗</a>
+				<a href="https://docs.echovalue.dev/guides/webhook-scheduled-jobs/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">read docs ↗</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="preview" class="section">
+		<div class="container container-narrow">
+			<div class="section-header">
+				<h2>preview</h2>
+				<p>Scheduled POST excerpt</p>
+			</div>
+			<div class="code-block">
+				<pre><code>{
+  "type": "scheduled_webhook_run",
+  "webhookId": "heartbeat",
+  "scheduledFor": "2026-12-21T12:15:00Z",
+  "executedAt": "2026-12-21T12:15:01Z"
+}</code></pre>
+			</div>
+			<p>Read scheduledFor and executedAt in the incoming POST. In this example the difference is one second. A 15-minute schedule runs four times an hour at 2 credits per run. Disable your test schedule when finished.</p>
+			<div class="hero-actions">
+				<a href="../scheduled-webhook/" class="btn btn-secondary">Scheduled webhook →</a>
+				<a href="https://webhook.echovalue.dev/" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">test a webhook ↗</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contact Section -->
+	<section id="contact" class="section bg-light">
+		<div class="container">
+			<div class="section-header">
+				<h2>contact</h2>
+				<p>Questions, feedback, or feature requests about Webhook API.</p>
+			</div>
+
+			<div class="contact-info">
+				<div class="contact-item">
+					<h3>Email</h3>
+					support at echovalue dot dev
+				</div>
+				<div class="contact-item">
+					<h3>Social</h3>
+					<div class="social-links">
+						<a href="https://twitter.com/emln_" aria-label="Twitter" target="_blank" rel="noopener noreferrer">
+							<i class="fab fa-twitter"></i>
+						</a>
+						<a href="https://www.linkedin.com/in/emlns/" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+							<i class="fab fa-linkedin"></i>
+						</a>
+						<a href="https://github.com/njoylab" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+							<i class="fab fa-github"></i>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	</main>
+
+	<!-- Footer -->
+	<footer class="footer">
+		<div class="container">
+			<div class="footer-content">
+				<ul class="footer-links">
+					<li><a href="/">Home</a></li>
+					<li><a href="/db-api/">DB API</a></li>
+					<li><a href="/webhook-api/">Webhook API</a></li>
+					<li><a href="https://docs.echovalue.dev" target="_blank" rel="noopener noreferrer">Documentation</a></li>
+					<li><a href="https://dash.echovalue.dev" target="_blank" rel="noopener noreferrer">Dashboard</a></li>
+					<li><a href="/privacy">Privacy</a></li>
+					<li><a href="https://github.com/njoylab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+					<li><a href="/toc">Terms</a></li>
+				</ul>
+			</div>
+			<div class="footer-bottom">
+				<p>
+					Built by <a href="https://www.njoylab.com" target="_blank" rel="noopener noreferrer">nJoyLab.com</a> ·
+					IT12822520966 · <span class="text-mono">v2.0</span>
+				</p>
+			</div>
+		</div>
+	</footer>
+	<script src="../assets/js/nav-toggle.js?v=2"></script>
+	<script src="../assets/js/theme-toggle.js?v=1"></script>
+	<script src="../assets/js/code-tabs.js?v=1" defer></script>
+</body>
+
+</html>

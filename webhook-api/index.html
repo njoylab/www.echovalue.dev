@@ -172,7 +172,7 @@
 			<div class="section-header">
 				<h2>how-it-works</h2>
 				<p>Three steps and no server. One endpoint for every trigger source.</p>
-				<p>Native formats are available for Slack, Discord, Teams, Telegram, and PagerDuty.</p>
+				<p>Inbound email supports native formats for Slack, Discord, Teams, Telegram, and PagerDuty.</p>
 			</div>
 
 			<div class="code-block">
@@ -251,7 +251,7 @@ curl \
 						<h3>email trigger</h3>
 					</div>
 					<div class="project-card-content">
-						<p>Every webhook can get an opaque mailbox address such as <span class="text-mono">&lt;mailboxId&gt;@hook.echovalue.dev</span>. Send an email and receive the parsed message as JSON.</p>
+						<p>An inbound email webhook gets an opaque mailbox address such as <span class="text-mono">&lt;mailboxId&gt;@hook.echovalue.dev</span>. Send an email and receive the parsed message as JSON. <a href="../email-to-webhook/">Email to webhook →</a></p>
 					</div>
 				</div>
 				<div class="project-card">
@@ -260,7 +260,7 @@ curl \
 						<h3>cron trigger</h3>
 					</div>
 					<div class="project-card-content">
-						<p>Run scheduled webhook calls for periodic jobs, reminders, heartbeat checks, and automation workflows without hosting a scheduler.</p>
+						<p>Run scheduled webhook calls for periodic jobs, reminders, heartbeat checks, and automation workflows without hosting a scheduler. <a href="../scheduled-webhook/">Schedule a webhook →</a></p>
 					</div>
 				</div>
 				<div class="project-card">
@@ -269,7 +269,7 @@ curl \
 						<h3>structured delivery</h3>
 					</div>
 					<div class="project-card-content">
-						<p>Receive JSON payloads at your endpoint with a consistent event model across email, cron, and test triggers.</p>
+						<p>Inspect the JSON sent by each task. Scheduled payloads include the planned and actual execution times. <a href="../cron-to-http-request/">Cron to HTTP request →</a></p>
 					</div>
 				</div>
 			</div>
@@ -360,7 +360,7 @@ curl \
 		<div class="container">
 			<div class="section-header">
 				<h2>native-formats</h2>
-				<p>Set <span class="text-mono">format</span> once. No payload handling on your end.</p>
+				<p>Set <span class="text-mono">format</span> for inbound email. Scheduled webhooks always send JSON.</p>
 			</div>
 
 			<div class="code-block">
@@ -380,7 +380,7 @@ curl 'https://api.echovalue.dev/webhook' \<br />
 					</div>
 					<div class="project-card-content">
 						<p>Posts to any channel via Incoming Webhooks. Subject and sender formatted in Slack markdown.
-							<a href="https://docs.echovalue.dev/webhook/formats/slack/" target="_blank" rel="noopener noreferrer">Setup guide →</a>
+							<a href="../email-to-slack/">Email to Slack →</a>
 						</p>
 					</div>
 				</div>
@@ -391,7 +391,7 @@ curl 'https://api.echovalue.dev/webhook' \<br />
 					</div>
 					<div class="project-card-content">
 						<p>Delivers to a Discord channel webhook. Emails arrive as formatted messages with bold subject.
-							<a href="https://docs.echovalue.dev/webhook/formats/discord/" target="_blank" rel="noopener noreferrer">Setup guide →</a>
+							<a href="../email-to-discord/">Email to Discord →</a>
 						</p>
 					</div>
 				</div>
@@ -412,7 +412,7 @@ curl 'https://api.echovalue.dev/webhook' \<br />
 					</div>
 					<div class="project-card-content">
 						<p>Sends via Telegram Bot API with HTML formatting. Works for personal chats, groups, and
-							channels. Requires <span class="text-mono">options.chat_id</span>. <a href="https://docs.echovalue.dev/webhook/formats/telegram/" target="_blank" rel="noopener noreferrer">Setup guide →</a></p>
+							channels. Requires <span class="text-mono">options.chat_id</span>. <a href="../email-to-telegram/">Email to Telegram →</a></p>
 					</div>
 				</div>
 				<div class="project-card">

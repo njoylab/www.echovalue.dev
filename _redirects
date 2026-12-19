@@ -29,3 +29,15 @@
 /db-api/agent-state https://docs.echovalue.dev/guides/agent-shared-state/ 301
 /db-api/agent-state/ https://docs.echovalue.dev/guides/agent-shared-state/ 301
 /db-api/agent-state/index.html https://docs.echovalue.dev/guides/agent-shared-state/ 301
+/email-to-slack /email-to-slack/ 301
+/email-to-slack/index.html /email-to-slack/ 301
+/email-to-discord /email-to-discord/ 301
+/email-to-discord/index.html /email-to-discord/ 301
+/email-to-telegram /email-to-telegram/ 301
+/email-to-telegram/index.html /email-to-telegram/ 301
+/email-to-webhook /email-to-webhook/ 301
+/email-to-webhook/index.html /email-to-webhook/ 301
+/scheduled-webhook /scheduled-webhook/ 301
+/scheduled-webhook/index.html /scheduled-webhook/ 301
+/cron-to-http-request /cron-to-http-request/ 301
+/cron-to-http-request/index.html /cron-to-http-request/ 301

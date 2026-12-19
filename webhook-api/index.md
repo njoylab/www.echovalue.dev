@@ -10,8 +10,8 @@ Webhook API delivers HTTP webhook events from multiple trigger sources. The firs
 - Supports inbound email triggers through opaque mailbox addresses
 - Supports cron-triggered webhook delivery for scheduled automation
 - Sends structured JSON payloads to the configured endpoint
-- Supports native output formats for Slack, Discord, Teams, Telegram, and PagerDuty
-- Supports custom payload mappers
+- Supports inbound email output formats for Slack, Discord, Teams, Telegram, and PagerDuty
+- Supports custom payload mappers for email. Scheduled deliveries always use scheduled-run JSON.
 
 ## Who It Is For
 
@@ -59,10 +59,19 @@ Webhook API delivers HTTP webhook events from multiple trigger sources. The firs
 curl 'https://api.echovalue.dev/webhook' \
   -H 'x-token: mytoken' \
   -H 'content-type: application/json' \
-  -d '{"url":"https://myapp.example.com/hooks/events","trigger":"email"}'
+  -d '{"url":"https://myapp.example.com/hooks/events","includeAttachments":false}'
 ```
 
 ## Related Pages
 
 - Documentation index: `https://docs.echovalue.dev/`
 - Homepage: `https://www.echovalue.dev/`
+
+## Examples
+
+- [Email to Slack](https://www.echovalue.dev/email-to-slack/)
+- [Email to Discord](https://www.echovalue.dev/email-to-discord/)
+- [Email to Telegram](https://www.echovalue.dev/email-to-telegram/)
+- [Email to Webhook](https://www.echovalue.dev/email-to-webhook/)
+- [Scheduled Webhook](https://www.echovalue.dev/scheduled-webhook/)
+- [Cron to HTTP Request](https://www.echovalue.dev/cron-to-http-request/)

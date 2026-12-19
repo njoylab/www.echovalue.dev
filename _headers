@@ -69,3 +69,63 @@
 
 /.well-known/agent-skills/agent-skills.md
   Content-Type: text/markdown; charset=utf-8
+
+/email-to-slack/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+  Link: <https://docs.echovalue.dev/openapi.yaml>; rel="service-desc"; type="application/yaml"
+  Link: <https://docs.echovalue.dev/webhook/formats/slack/>; rel="service-doc"; type="text/html"
+  Link: </email-to-slack/index.md>; rel="describedby"; type="text/markdown"
+
+/email-to-slack/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://www.echovalue.dev/email-to-slack/>; rel="canonical"
+
+/email-to-discord/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+  Link: <https://docs.echovalue.dev/openapi.yaml>; rel="service-desc"; type="application/yaml"
+  Link: <https://docs.echovalue.dev/webhook/formats/discord/>; rel="service-doc"; type="text/html"
+  Link: </email-to-discord/index.md>; rel="describedby"; type="text/markdown"
+
+/email-to-discord/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://www.echovalue.dev/email-to-discord/>; rel="canonical"
+
+/email-to-telegram/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+  Link: <https://docs.echovalue.dev/openapi.yaml>; rel="service-desc"; type="application/yaml"
+  Link: <https://docs.echovalue.dev/webhook/formats/telegram/>; rel="service-doc"; type="text/html"
+  Link: </email-to-telegram/index.md>; rel="describedby"; type="text/markdown"
+
+/email-to-telegram/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://www.echovalue.dev/email-to-telegram/>; rel="canonical"
+
+/email-to-webhook/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+  Link: <https://docs.echovalue.dev/openapi.yaml>; rel="service-desc"; type="application/yaml"
+  Link: <https://docs.echovalue.dev/guides/webhook-inbound-email/>; rel="service-doc"; type="text/html"
+  Link: </email-to-webhook/index.md>; rel="describedby"; type="text/markdown"
+
+/email-to-webhook/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://www.echovalue.dev/email-to-webhook/>; rel="canonical"
+
+/scheduled-webhook/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+  Link: <https://docs.echovalue.dev/openapi.yaml>; rel="service-desc"; type="application/yaml"
+  Link: <https://docs.echovalue.dev/guides/webhook-scheduled-jobs/>; rel="service-doc"; type="text/html"
+  Link: </scheduled-webhook/index.md>; rel="describedby"; type="text/markdown"
+
+/scheduled-webhook/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://www.echovalue.dev/scheduled-webhook/>; rel="canonical"
+
+/cron-to-http-request/
+  Link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json"
+  Link: <https://docs.echovalue.dev/openapi.yaml>; rel="service-desc"; type="application/yaml"
+  Link: <https://docs.echovalue.dev/guides/webhook-scheduled-jobs/>; rel="service-doc"; type="text/html"
+  Link: </cron-to-http-request/index.md>; rel="describedby"; type="text/markdown"
+
+/cron-to-http-request/index.md
+  Content-Type: text/markdown; charset=utf-8
+  Link: <https://www.echovalue.dev/cron-to-http-request/>; rel="canonical"

@@ -40,6 +40,12 @@ echoValue offers [free developer tools](https://www.echovalue.dev/#tools) and [p
 - Monitor API: `https://www.echovalue.dev/monitor-api/`
 - Monitor API markdown index: `https://www.echovalue.dev/monitor-api/index.md`
 
+## Webhook examples
+
+- [Email to Webhook](https://www.echovalue.dev/email-to-webhook/) for incoming JSON
+- Forward email to [Slack](https://www.echovalue.dev/email-to-slack/), [Discord](https://www.echovalue.dev/email-to-discord/) or [Telegram](https://www.echovalue.dev/email-to-telegram/)
+- [Scheduled Webhook](https://www.echovalue.dev/scheduled-webhook/) and [Cron to HTTP Request](https://www.echovalue.dev/cron-to-http-request/) for scheduled JSON POSTs
+
 ## API Utilities
 
 - [My IP](https://docs.echovalue.dev/myip/) returns the caller's public IP and location

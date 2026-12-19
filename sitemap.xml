@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.echovalue.dev/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://www.echovalue.dev/webhook-api/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -35,5 +35,23 @@
     <lastmod>2026-10-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://www.echovalue.dev/email-to-slack/</loc>
+  </url>
+  <url>
+    <loc>https://www.echovalue.dev/email-to-discord/</loc>
+  </url>
+  <url>
+    <loc>https://www.echovalue.dev/email-to-telegram/</loc>
+  </url>
+  <url>
+    <loc>https://www.echovalue.dev/email-to-webhook/</loc>
+  </url>
+  <url>
+    <loc>https://www.echovalue.dev/scheduled-webhook/</loc>
+  </url>
+  <url>
+    <loc>https://www.echovalue.dev/cron-to-http-request/</loc>
   </url>
 </urlset>
